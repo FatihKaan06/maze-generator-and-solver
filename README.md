@@ -15,6 +15,31 @@ A Java-based console application that generates random solvable mazes and finds 
 2. **Generation (Iterative DFS):** Starting from an initial cell, the algorithm randomly selects an unvisited neighbor, removes the wall between them, and pushes the cell onto a stack. When it hits a dead end, it backtracks until all cells are visited.
 3. **Solving:** The solver traverses the generated paths from the entry point to the exit, marking the active solution path and rendering it in the console.
 
+## Example Output
+
++   +---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+
+| *   * |     *   *   * |                         *   *   *   *   *   *   *   * |
++---+   +---+   +---+   +---+---+---+   +---+---+   +---+---+---+---+---+---+   +
+|   | *   *   * |   | *   * | *   * |       | *   * |       |       | *   *   * |
++   +---+---+---+   +---+   +   +   +---+---+   +---+   +   +---+   +   +---+---+
+|   |       |           | * | * | *   *   * | *   * |   |       |   | * | *   * |
++   +   +   +   +---+   +   +   +---+---+   +---+   +   +---+   +   +   +   +   +
+|       |           |   | *   * |       | *   *   * |   |   |       | *   * | * |
++   +---+---+---+---+   +---+---+   +   +---+---+---+   +   +---+   +---+---+   +
+|   |       |   |           |       |                   |       |   | *   * | * |
++   +   +   +   +   +---+---+   +   +---+---+---+---+---+---+   +   +   +   +   +
+|       |       |       |       |           |       |       |       | * | *   * |
++---+---+---+   +---+   +   +---+---+---+   +   +   +   +   +   +---+   +---+---+
+|               |   |       |   |       |       |   |   |   |   | *   * | *   * |
++   +---+---+---+   +---+---+   +   +   +---+---+   +   +   +---+   +---+   +   +
+|   |               |               |           |   |   |   | *   * |     * | * |
++   +---+---+   +   +---+---+---+---+---+---+   +   +   +   +   +---+---+   +   +
+|   |           |       |       |       |       |   |   |   | * | *   * | * | * |
++   +   +---+---+---+   +   +   +   +   +   +   +   +   +   +   +   +   +   +   +
+|       |                   |       |       |   |       |     *   * | *   * | * |
++---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+   +
+
+
 ## Project Structure
 
 ```text
